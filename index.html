@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrustedIQ — Contract-to-Cash Intelligence</title>
+  <meta name="description" content="TrustedIQ turns signed contracts into trusted commercial data. Ask Trusted Tim, our contract guru, anything." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500;9..40,700&family=Fragment+Mono:ital@0;1&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="chat.css" />
+  <link rel="stylesheet" href="intro.css" />
+</head>
+<body>
+
+  <!-- ===== Top bar ===== -->
+  <header class="bar">
+    <a class="wordmark" href="/" aria-label="TrustedIQ home">
+      <img src="assets/trustediq-logo-white.svg" alt="TrustedIQ" />
+    </a>
+    <div class="bar-right">
+      <div class="lang-switch" id="langSwitch" role="group" aria-label="Language">
+        <button type="button" class="lang" data-lang="en">EN</button>
+        <button type="button" class="lang" data-lang="es">ES</button>
+        <button type="button" class="lang" data-lang="de">DE</button>
+      </div>
+      <span class="status"><span class="pulse"></span> <span data-i18n="status">Trusted Tim · Online</span></span>
+    </div>
+  </header>
+
+  <main class="stage">
+
+    <!-- ===== cyber.fund-style hero: particle sphere + info panels ===== -->
+    <div class="panel-grid">
+      <section class="panel visual">
+        <canvas id="cloud" aria-hidden="true"></canvas>
+        <p class="visual-caption" data-i18n="cap">The intelligence layer for contract-to-cash</p>
+      </section>
+      <div class="panel-stack">
+        <section class="panel">
+          <h2 class="panel-label" data-i18n="howLabel">How it works</h2>
+          <ul class="spec-list">
+            <li data-i18n="how1">Reads every signed contract</li>
+            <li data-i18n="how2">Extracts the commercial truth</li>
+            <li data-i18n="how3">Reconciles across your systems</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h2 class="panel-label" data-i18n="getLabel">What you get</h2>
+          <ul class="spec-list">
+            <li data-i18n="get1">~98% contract-to-system accuracy</li>
+            <li data-i18n="get2">Continuous reconciliation</li>
+            <li data-i18n="get3">Clause-level audit trail</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <p class="helper" data-i18n-html="helper">Ask Trusted Tim below — or type <span class="accent">/demo</span>.</p>
+
+    <!-- ===== Trusted Tim chat (on the homepage) ===== -->
+    <section class="window" aria-label="Trusted Tim, TrustedIQ contract guru">
+      <div class="window-head">
+        <span class="dots"><i></i><i></i><i></i></span>
+        <span class="window-title">trusted tim — contract guru</span>
+        <span class="window-meta" id="connMode">local</span>
+      </div>
+
+      <div class="chat" id="chat" role="log" aria-live="polite">
+        <!-- messages injected by chat.js -->
+      </div>
+
+      <!-- primary actions -->
+      <div class="suggest" id="suggest">
+        <button class="sug" data-send="Tell me about the product" data-i18n="sugProduct">Product</button>
+        <button class="sug" data-send="Who's on the team?" data-i18n="sugTeam">Team</button>
+        <button class="sug primary" data-cmd="/demo" data-i18n="sugDemo">Book a demo</button>
+        <button class="sug" data-ask="1" data-i18n="sugAsk">Ask us anything</button>
+      </div>
+
+      <form class="prompt-line" id="console" autocomplete="off">
+        <span class="ps1">you&nbsp;›</span>
+        <input id="cmdInput" type="text" data-i18n-ph="inputPh" placeholder="Ask a question, or type /help" aria-label="Message" />
+        <button type="submit" class="send" data-i18n="send" aria-label="Send">send</button>
+      </form>
+    </section>
+
+    <p class="footnote" data-i18n-html="footnote">Trusted Tim can occasionally get things wrong — for anything specific, <a href="mailto:hello@trustediq.com">book a demo</a>.</p>
+  </main>
+
+  <!-- Space-loader intro (plays once per session) -->
+  <script src="intro.js"></script>
+  <script src="chat.js"></script>
+</body>
+</html>

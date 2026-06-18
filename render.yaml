@@ -1,0 +1,15 @@
+# Render Blueprint — deploys the TrustedIQ site + Trusted Tim backend.
+# On Render: New → Blueprint → connect this repo. Then add the API key in the
+# dashboard (Environment tab) — it is NOT stored in this file.
+services:
+  - type: web
+    name: trustediq-trusted-tim
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false        # you paste this in the Render dashboard, never in code
+      - key: NODE_ENV
+        value: production

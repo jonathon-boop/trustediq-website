@@ -1,0 +1,17 @@
+{
+  "name": "trustediq-website",
+  "version": "1.0.0",
+  "description": "TrustedIQ website + contract-to-cash assistant backend",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.69.0",
+    "express": "^4.21.2"
+  }
+}
